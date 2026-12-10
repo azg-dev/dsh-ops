@@ -1,3 +1,5 @@
+> **Fork notice:** pinned to upstream `v0.5.7` (`d465b75fc9`). See [FORK.md](FORK.md) for the pin, vetting notes and compatibility. Everything below is upstream's README, unchanged.
+
 <p align="center">
   <img src="docs/assets/readme/dsh-ops-header.svg" alt="dsh-ops 表头" width="640">
 </p>
